@@ -13,7 +13,7 @@ Under the CBN's July 2024 *Guidelines on Management of Dormant Accounts, Unclaim
 
 `scripts/fetch_sources.sh` downloads each bank's list from `scripts/sources.json`, and `scripts/build_index.py` parses it into small JSON shards keyed by the first two letters of each name (`public/data/s/ad.json`). The page loads only the one shard a search needs, about 300 KB compressed at most, which keeps it light on data.
 
-A GitHub Action rebuilds the index on the 1st of every month; another deploys `public/` to GitHub Pages.
+Run `./scripts/fetch_sources.sh` to refresh the lists; `public/` is a plain static site that deploys anywhere (Vercel, Netlify, GitHub Pages) with no build step.
 
 ## Adding a bank
 

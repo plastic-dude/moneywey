@@ -24,3 +24,7 @@ h2{font-size:20px;margin:36px 0 12px}
 .warn{background:var(--amberbg);color:var(--amber);border-radius:12px;padding:12px 14px}
 .sources ul{padding-left:18px}.small{font-size:13px;color:var(--mut)}footer{padding:30px 20px 50px}
 a{color:var(--g)}
+
+.af{display:grid;gap:10px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.af textarea,.af input:not([type=checkbox]){font:inherit;padding:12px;border:1px solid var(--line);border-radius:10px;width:100%}
+.af button{border:0;background:var(--g);color:#fff;font-weight:700;font-size:16px;padding:12px;border-radius:10px;cursor:pointer}

@@ -6,7 +6,7 @@
 <title>MoneyWey · Find money Nigerian banks are holding in your name</title>
 <meta name="description" content="Search every published dormant bank account list in Nigeria at once. Free. Your search never leaves your phone.">
 <meta property="og:title" content="Is a bank holding money in your name? Check in 5 seconds.">
-<meta property="og:description" content="MoneyWey searches 330,000+ dormant accounts that Nigerian banks published under the CBN rule. Free, private, no sign-up.">
+<meta property="og:description" content="MoneyWey searches 390,000+ dormant accounts that Nigerian banks published under the CBN rule. Free, private, no sign-up.">
 <meta name="theme-color" content="#0b6b3a">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -21,12 +21,24 @@
       <button>Search</button>
     </form>
     <p class="hint">Search yourself, then your parents, grandparents, an old business or a late relative. Order of names doesn't matter.</p>
-    <p class="stat"><b id="total">330,000+</b> accounts from <b id="banks">5</b> banks · searched on your phone, never sent to us</p>
+    <p class="stat"><b id="total">390,000+</b> accounts from <b id="banks">8</b> banks · searched on your phone, never sent to us</p>
   </div>
 </header>
 
 <main class="wrap">
   <section id="out" aria-live="polite"></section>
+
+  <section class="alert" id="alert">
+    <h2>Get told when a new list names your family</h2>
+    <p>Banks publish fresh lists every few months. Add up to five names (yours, parents, a late relative, an old business) and we'll message you if one shows up.</p>
+    <form id="af" class="af">
+      <textarea id="an" rows="3" placeholder="One full name per line" required></textarea>
+      <input id="ac" placeholder="Email or WhatsApp number" required>
+      <label class="small"><input type="checkbox" id="ak" required> Contact me only about matches for these names. Delete me anytime by replying STOP.</label>
+      <button>Turn on alerts</button>
+      <p id="am" class="small" aria-live="polite"></p>
+    </form>
+  </section>
 
   <section class="how">
     <h2>Found a name? Here's the way back to the money</h2>
@@ -42,6 +54,13 @@
   <section class="sources">
     <h2>Lists we search</h2>
     <ul id="srcs"></ul>
+    <h2>Banks with their own lookup</h2>
+    <p class="small">These banks don't publish a downloadable list, so check them directly:
+      <a href="https://www.zenithbank.com/dormant-account" target="_blank" rel="noopener">Zenith</a> ·
+      <a href="https://dormantaccount.firstbanknigeria.com/" target="_blank" rel="noopener">FirstBank</a> ·
+      <a href="https://unionbankng.com/in-the-news/cbn-directive-compliance-on-accounts-dormant-for-10-years/" target="_blank" rel="noopener">Union Bank</a> ·
+      <a href="https://ecobank.com/ng/dormant-account" target="_blank" rel="noopener">Ecobank</a> ·
+      <a href="https://fi-ubtf.cbn.gov.ng/" target="_blank" rel="noopener">CBN (all banks, moved funds)</a></p>
     <p class="small">We only show what each bank already published: the name, bank, branch and account type. We drop account numbers and balances on purpose. Is a list missing, or want a name removed? <a href="https://github.com/plastic-dude/moneywey/issues" target="_blank" rel="noopener">Tell us</a>.</p>
   </section>
 </main>

@@ -41,6 +41,16 @@ def parse_xlsx(path, src, name_hdr, cur_hdr=None, branch_hdr=None):
                 continue
             g = lambda h: row[hdr.index(h)] if h and h in hdr else ""
             add(g(name_hdr), src, g(branch_hdr), "", g(cur_hdr) or "")
+def parse_fidelity(path, src):
+    for line in open(path, errors="ignore"):
+        c = cols(line)
+        if len(c) == 3 and c[1].upper() in ("CORPORATE", "INDIVIDUAL"): add(c[0], src, c[2], c[1])
+def parse_polaris(path, src):
+    for line in open(path, errors="ignore"):
+        m = re.match(r"\s*\d+\s+Polaris\s+(.*)", line, re.I)
+        if not m: continue
+        c = cols(m.group(1))
+        if len(c) >= 3: add(c[1], src, c[0])
 P = lambda f: os.path.join(RAW, f)
 parse_access(P("access_q1_2026.txt"), "access_q1_2026")
 parse_access(P("access_jan_jun_2026.txt"), "access_jan_jun_2026")
@@ -49,6 +59,10 @@ parse_sc(P("stanchart.txt"), "stanchart_sep_2026")
 parse_xlsx(P("gtbank_q2_2026.xlsx"), "gtbank_q2_2026", "ACCOUNT NAME", "CURRENCY")
 parse_xlsx(P("sterling_jan2027.xlsx"), "sterling_jan_2027", "ACCOUNT NAME", None, "BRANCH")
 parse_xlsx(P("9psb_sep2026.xlsx"), "9psb_sep_2026", "ACCOUNT NAME")
+parse_fidelity(P("fidelity_2025.txt"), "fidelity_2025")
+parse_polaris(P("polaris_q4_2024.txt"), "polaris_q4_2024")
+parse_xlsx(P("stanbic_10y.xlsx"), "stanbic_10y", "ACCOUNT NAME", None, "ADDRESS")
+parse_xlsx(P("stanbic_sep2026.xlsx"), "stanbic_sep_2026", "ACCOUNT NAME", None, "BRANCH")
 STOP = {"LTD","LIMITED","NIG","NIGERIA","AND","THE","OF","ENT","ENTERPRISES","VENTURES","INTL","INTERNATIONAL","CO","COY","PLC","MR","MRS","LATE","ESTATE"}
 shards = collections.defaultdict(list)
 for i, r in enumerate(recs):

@@ -1,9 +1,79 @@
 {
- "access_q1_2026": {"bank":"Access Bank","list":"Dormant accounts pending remittance to CBN, as at Q1 2026","status":"pending","url":"http://accessbankplc.com/access/media/documents/Q1-2026-Dormant-Accounts.pdf","help":"http://www.accessbankplc.com/help/dormant-accounts"},
- "access_jan_jun_2026": {"bank":"Access Bank","list":"Dormant accounts eligible for transfer, Jan to Jun 2026","status":"pending","url":"https://www.accessbankplc.com/access/media/documents/DORMANT-ACCOUNTS-ELIGIBLE-FOR-TRANSFER-IN-THE-NEXT-6-MONTHS_(JAN-JUNE%202026)_V1.1.pdf","help":"http://www.accessbankplc.com/help/dormant-accounts"},
- "access_cdms": {"bank":"Access Bank","list":"Published dormant accounts (legacy Diamond Bank)","status":"pending","url":"https://www.accessbankplc.com/access/media/documents/WEBSITE-PUBLISHING-CDMS.pdf","help":"http://www.accessbankplc.com/help/dormant-accounts"},
- "gtbank_q2_2026": {"bank":"GTBank","list":"Dormant accounts moved to CBN, as at Q2 2026","status":"moved","url":"https://gtbank-plc.files.svdcdn.com/production/general/List-of-dormant-accounts-moved-to-CBN-as-at-Q2-2026.xlsx?dm=1787071871","help":"https://fi-ubtf.cbn.gov.ng/"},
- "sterling_jan_2027": {"bank":"Sterling Bank","list":"Accounts eligible for movement to CBN in January 2027","status":"pending","url":"https://sterling.ng/wp-content/uploads/2026/08/ACCOUNTS-ELIGIBLE-FOR-MOVEMENT-IN-JANUARY-2027.xlsx","help":"https://sterling.ng/unclaimed-balances"},
- "stanchart_sep_2026": {"bank":"Standard Chartered","list":"Unclaimed accounts as at September 2026","status":"dormant","url":"https://av.sc.com/ng/content/docs/ng-list-of-dormant-accounts.pdf","help":"mailto:clientcare.ng@sc.com"},
- "9psb_sep_2026": {"bank":"9PSB","list":"Dormant accounts as at 30 September 2026","status":"dormant","url":"https://9psb.com.ng/wp-content/uploads/2026/11/9PSB-DORMANT-ACCOUNT-AS-AT-30TH-SEPT-2026.xlsx","help":"https://9psb.com.ng/"}
+ "access_q1_2026": {
+  "bank": "Access Bank",
+  "list": "Dormant accounts pending remittance to CBN, as at Q1 2026",
+  "status": "pending",
+  "url": "http://accessbankplc.com/access/media/documents/Q1-2026-Dormant-Accounts.pdf",
+  "help": "http://www.accessbankplc.com/help/dormant-accounts"
+ },
+ "access_jan_jun_2026": {
+  "bank": "Access Bank",
+  "list": "Dormant accounts eligible for transfer, Jan to Jun 2026",
+  "status": "pending",
+  "url": "https://www.accessbankplc.com/access/media/documents/DORMANT-ACCOUNTS-ELIGIBLE-FOR-TRANSFER-IN-THE-NEXT-6-MONTHS_(JAN-JUNE%202026)_V1.1.pdf",
+  "help": "http://www.accessbankplc.com/help/dormant-accounts"
+ },
+ "access_cdms": {
+  "bank": "Access Bank",
+  "list": "Published dormant accounts (legacy Diamond Bank)",
+  "status": "pending",
+  "url": "https://www.accessbankplc.com/access/media/documents/WEBSITE-PUBLISHING-CDMS.pdf",
+  "help": "http://www.accessbankplc.com/help/dormant-accounts"
+ },
+ "gtbank_q2_2026": {
+  "bank": "GTBank",
+  "list": "Dormant accounts moved to CBN, as at Q2 2026",
+  "status": "moved",
+  "url": "https://gtbank-plc.files.svdcdn.com/production/general/List-of-dormant-accounts-moved-to-CBN-as-at-Q2-2026.xlsx?dm=1787071871",
+  "help": "https://fi-ubtf.cbn.gov.ng/"
+ },
+ "sterling_jan_2027": {
+  "bank": "Sterling Bank",
+  "list": "Accounts eligible for movement to CBN in January 2027",
+  "status": "pending",
+  "url": "https://sterling.ng/wp-content/uploads/2026/08/ACCOUNTS-ELIGIBLE-FOR-MOVEMENT-IN-JANUARY-2027.xlsx",
+  "help": "https://sterling.ng/unclaimed-balances"
+ },
+ "stanchart_sep_2026": {
+  "bank": "Standard Chartered",
+  "list": "Unclaimed accounts as at September 2026",
+  "status": "dormant",
+  "url": "https://av.sc.com/ng/content/docs/ng-list-of-dormant-accounts.pdf",
+  "help": "mailto:clientcare.ng@sc.com"
+ },
+ "9psb_sep_2026": {
+  "bank": "9PSB",
+  "list": "Dormant accounts as at 30 September 2026",
+  "status": "dormant",
+  "url": "https://9psb.com.ng/wp-content/uploads/2026/11/9PSB-DORMANT-ACCOUNT-AS-AT-30TH-SEPT-2026.xlsx",
+  "help": "https://9psb.com.ng/"
+ },
+ "fidelity_2025": {
+  "bank": "Fidelity Bank",
+  "list": "Dormant accounts above 10 years (published Feb 2025)",
+  "status": "pending",
+  "url": "https://www.fidelitybank.ng/documents/Dormant_Account_above_10_years_2024__18_feb_2025.pdf",
+  "help": "https://www.fidelitybank.ng/unclaimed-balances"
+ },
+ "polaris_q4_2024": {
+  "bank": "Polaris Bank",
+  "list": "Dormant accounts register, Q4 2024",
+  "status": "pending",
+  "url": "https://www.polarisbanklimited.com/wp-content/uploads/2025/03/Q4-2024-DORMANT-ACCOUNTS-REGISTER.pdf",
+  "help": "https://www.polarisbanklimited.com/dormant-accounts-register"
+ },
+ "stanbic_10y": {
+  "bank": "Stanbic IBTC",
+  "list": "Dormant accounts 10 years and above",
+  "status": "pending",
+  "url": "https://www.stanbicibtcbank.com/static_file/Nigeria/nigeriabank/Personal/FileDownloads/Stanbic%20IBTC%20Bank%20Dormant%20Accounts/DORMANT%20ACCOUNTS%2010%20YEARS%20AND%20ABOVE.xlsx",
+  "help": "https://www.stanbicibtcbank.com/nigeriabank/personal/news/circular-to-all-banks"
+ },
+ "stanbic_sep_2026": {
+  "bank": "Stanbic IBTC",
+  "list": "Dormant accounts due by September 2026",
+  "status": "pending",
+  "url": "https://www.stanbicibtcbank.com/static_file/Nigeria/nigeriabank/Personal/FileDownloads/Stanbic%20IBTC%20Bank%20Dormant%20Accounts/Dormant%20Accounts%2010%20years%20and%20above-%20September%202026.xlsx",
+  "help": "https://www.stanbicibtcbank.com/nigeriabank/personal/news/circular-to-all-banks"
+ }
 }

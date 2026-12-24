@@ -1,0 +1,69 @@
+{
+ "total": 330188,
+ "sources": [
+  {
+   "bank": "Access Bank",
+   "list": "Dormant accounts pending remittance to CBN, as at Q1 2026",
+   "status": "pending",
+   "url": "http://accessbankplc.com/access/media/documents/Q1-2026-Dormant-Accounts.pdf",
+   "help": "http://www.accessbankplc.com/help/dormant-accounts",
+   "id": "access_q1_2026",
+   "count": 227093
+  },
+  {
+   "bank": "Access Bank",
+   "list": "Dormant accounts eligible for transfer, Jan to Jun 2026",
+   "status": "pending",
+   "url": "https://www.accessbankplc.com/access/media/documents/DORMANT-ACCOUNTS-ELIGIBLE-FOR-TRANSFER-IN-THE-NEXT-6-MONTHS_(JAN-JUNE%202026)_V1.1.pdf",
+   "help": "http://www.accessbankplc.com/help/dormant-accounts",
+   "id": "access_jan_jun_2026",
+   "count": 11478
+  },
+  {
+   "bank": "Access Bank",
+   "list": "Published dormant accounts (legacy Diamond Bank)",
+   "status": "pending",
+   "url": "https://www.accessbankplc.com/access/media/documents/WEBSITE-PUBLISHING-CDMS.pdf",
+   "help": "http://www.accessbankplc.com/help/dormant-accounts",
+   "id": "access_cdms",
+   "count": 7126
+  },
+  {
+   "bank": "GTBank",
+   "list": "Dormant accounts moved to CBN, as at Q2 2026",
+   "status": "moved",
+   "url": "https://gtbank-plc.files.svdcdn.com/production/general/List-of-dormant-accounts-moved-to-CBN-as-at-Q2-2026.xlsx?dm=1787071871",
+   "help": "https://fi-ubtf.cbn.gov.ng/",
+   "id": "gtbank_q2_2026",
+   "count": 2721
+  },
+  {
+   "bank": "Sterling Bank",
+   "list": "Accounts eligible for movement to CBN in January 2027",
+   "status": "pending",
+   "url": "https://sterling.ng/wp-content/uploads/2026/08/ACCOUNTS-ELIGIBLE-FOR-MOVEMENT-IN-JANUARY-2027.xlsx",
+   "help": "https://sterling.ng/unclaimed-balances",
+   "id": "sterling_jan_2027",
+   "count": 622
+  },
+  {
+   "bank": "Standard Chartered",
+   "list": "Unclaimed accounts as at September 2026",
+   "status": "dormant",
+   "url": "https://av.sc.com/ng/content/docs/ng-list-of-dormant-accounts.pdf",
+   "help": "mailto:clientcare.ng@sc.com",
+   "id": "stanchart_sep_2026",
+   "count": 792
+  },
+  {
+   "bank": "9PSB",
+   "list": "Dormant accounts as at 30 September 2026",
+   "status": "dormant",
+   "url": "https://9psb.com.ng/wp-content/uploads/2026/11/9PSB-DORMANT-ACCOUNT-AS-AT-30TH-SEPT-2026.xlsx",
+   "help": "https://9psb.com.ng/",
+   "id": "9psb_sep_2026",
+   "count": 80356
+  }
+ ],
+ "built": "24 Dec 2026"
+}

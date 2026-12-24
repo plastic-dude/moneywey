@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MoneyWey · Find money Nigerian banks are holding in your name</title>
+<meta name="description" content="Search every published dormant bank account list in Nigeria at once. Free. Your search never leaves your phone.">
+<meta property="og:title" content="Is a bank holding money in your name? Check in 5 seconds.">
+<meta property="og:description" content="MoneyWey searches 330,000+ dormant accounts that Nigerian banks published under the CBN rule. Free, private, no sign-up.">
+<meta name="theme-color" content="#0b6b3a">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="brand">MoneyWey<span>.</span></p>
+    <h1>Money wey dey wait you.</h1>
+    <p class="lede">Nigerian banks must publish every account left untouched for 10 years before the money moves to the CBN. The lists are scattered across dozens of PDFs. We put them in one search.</p>
+    <form id="f" class="search" autocomplete="off">
+      <input id="q" type="search" placeholder="Type a full name, e.g. Adebayo Oni" aria-label="Name to search" required>
+      <button>Search</button>
+    </form>
+    <p class="hint">Search yourself, then your parents, grandparents, an old business or a late relative. Order of names doesn't matter.</p>
+    <p class="stat"><b id="total">330,000+</b> accounts from <b id="banks">6</b> banks · searched on your phone, never sent to us</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="out" aria-live="polite"></section>
+
+  <section class="how">
+    <h2>Found a name? Here's the way back to the money</h2>
+    <ol>
+      <li><b>Still at the bank.</b> Walk into any branch of that bank with a valid ID and your BVN and ask to reactivate the account. Do it before it moves to the CBN and the process gets longer.</li>
+      <li><b>Already moved to the CBN.</b> The money isn't gone. Confirm it on the CBN Unclaimed Balances search, then start the reclaim through the same bank.</li>
+      <li><b>The owner has passed on.</b> The family usually needs the death certificate and letters of administration or probate. Ask the bank for its exact list first.</li>
+    </ol>
+    <p class="warn">Never pay anyone to "unlock" a dormant account, and never share your PIN or OTP. Reclaiming your own money at your bank is free.</p>
+    <p><a href="https://fi-ubtf.cbn.gov.ng/" target="_blank" rel="noopener">CBN Unclaimed Balances search →</a></p>
+  </section>
+
+  <section class="sources">
+    <h2>Lists we search</h2>
+    <ul id="srcs"></ul>
+    <p class="small">We only show what each bank already published: the name, bank, branch and account type. We drop account numbers and balances on purpose. Is a list missing, or want a name removed? <a href="https://github.com/plastic-dude/moneywey/issues" target="_blank" rel="noopener">Tell us</a>.</p>
+  </section>
+</main>
+
+<footer class="wrap small">Not affiliated with the CBN or any bank. A match is a lead: always confirm with the bank. Data last gathered <span id="built"></span>.</footer>
+<script src="app.js"></script>
+</body>
+</html>

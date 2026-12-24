@@ -1,0 +1,15 @@
+name: Refresh bank lists
+on:
+  schedule: [{ cron: "0 6 1 * *" }]
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils && pip install openpyxl
+      - run: ./scripts/fetch_sources.sh
+      - run: |
+          git config user.name "moneywey-bot"; git config user.email "bot@users.noreply.github.com"
+          git add public/data && git diff --cached --quiet || (git commit -m "Refresh bank lists" && git push)

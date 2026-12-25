@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MoneyWey · Find money Nigerian banks are holding in your name</title>
-<meta name="description" content="Search every published dormant bank account list in Nigeria at once. Free. Your search never leaves your phone.">
-<meta property="og:title" content="Is a bank holding money in your name? Check in 5 seconds.">
-<meta property="og:description" content="MoneyWey searches the dormant-account lists Nigerian banks published under the CBN rule. Free, private, no sign-up.">
+<title>MoneyWey · Find money held in your name in Nigeria: banks, dividends, pensions</title>
+<meta name="description" content="Search published Nigerian dormant bank accounts, unclaimed dividends and uncredited pensions at once. Free. Your search never leaves your phone.">
+<meta property="og:title" content="Is a bank, company or pension fund holding money in your name? Check in 5 seconds.">
+<meta property="og:description" content="MoneyWey searches dormant bank accounts, unclaimed dividends and uncredited pensions published in Nigeria. Free, private, no sign-up.">
 <meta name="theme-color" content="#0b6b3a">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -15,22 +15,23 @@
   <div class="wrap">
     <p class="brand">MoneyWey<span>.</span></p>
     <h1>Money wey dey wait you.</h1>
-    <p class="lede">Nigerian banks and other CBN-licensed lenders must publish accounts left untouched for 10 years before the money moves to the CBN. The lists are scattered across dozens of PDFs. We put them in one search.</p>
+    <p class="lede">Banks publish accounts left untouched for 10 years. Listed companies publish dividends nobody collected. Pension fund administrators publish workers whose contributions never reached their RSA. The lists are scattered across dozens of PDFs. We put them in one search.</p>
     <form id="f" class="search" autocomplete="off">
       <input id="q" type="search" placeholder="Type a full name, e.g. Adebayo Oni" aria-label="Name to search" required>
       <button>Search</button>
     </form>
-    <p class="hint">Search yourself, then your parents, grandparents, an old business or a late relative. Order of names doesn't matter.</p>
-    <p class="stat"><b id="total">Hundreds of thousands of</b> accounts from <b id="banks">several</b> <span id="banksw">banks</span> (<span id="kinds">commercial, merchant, non-interest and microfinance</span>) · searched on your phone, never sent to us</p>
+    <p class="hint">Search yourself, then your parents, grandparents, an old business, a late relative or a former employer. Order of names doesn't matter.</p>
+    <p class="stat"><b id="total">Over a million</b> names: <span id="kinds">dormant bank accounts, unclaimed dividends and uncredited pensions</span> · searched on your phone, never sent to us</p>
   </div>
 </header>
 
 <main class="wrap">
+  <div id="chips" class="chips" role="tablist" hidden><button data-k="all" class="on">All</button><button data-k="bank">Banks</button><button data-k="dividend">Dividends</button><button data-k="pension">Pensions</button></div>
   <section id="out" aria-live="polite"></section>
 
   <section class="alert" id="alert">
     <h2>Get told when a new list names your family</h2>
-    <p>Banks publish fresh lists every few months. Add up to five names (yours, parents, a late relative, an old business) and we'll message you if one shows up.</p>
+    <p>Banks, companies and pension firms publish fresh lists every few months. Add up to five names (yours, parents, a late relative, an old business) and we'll message you if one shows up.</p>
     <form id="af" class="af">
       <textarea id="an" rows="3" placeholder="One full name per line" required></textarea>
       <input id="ac" placeholder="Email or WhatsApp number" required>
@@ -41,17 +42,29 @@
   </section>
 
   <section class="how">
-    <h2>Found a name? Here's the way back to the money</h2>
-    <ol>
-      <li><b>Still at the bank.</b> Walk into any branch of that bank with a valid ID and your BVN and ask to reactivate the account. Do it before it moves to the CBN and the process gets longer.</li>
-      <li><b>Already moved to the CBN.</b> The money isn't gone. Confirm it on the CBN Unclaimed Balances search, then start the reclaim through the same bank.</li>
-      <li><b>The owner has passed on.</b> The family usually needs the death certificate and letters of administration or probate. Ask the bank for its exact list first.</li>
-    </ol>
-    <p class="warn">Never pay anyone to "unlock" a dormant account, and never share your PIN or OTP. Reclaiming your own money at your bank is free.</p>
-    <p><a href="https://fi-ubtf.cbn.gov.ng/" target="_blank" rel="noopener">CBN Unclaimed Balances search →</a></p>
-  </section>
+  <h2>Found a name? Here's the way back to the money</h2>
+  <h3>Bank account</h3>
+  <ol>
+    <li><b>Still at the bank.</b> Walk into any branch of that bank with a valid ID and your BVN and ask to reactivate the account. Do it before it moves to the CBN and the process gets longer.</li>
+    <li><b>Already moved to the CBN.</b> The money isn't gone. Confirm it on the CBN Unclaimed Balances search, then start the reclaim through the same bank.</li>
+  </ol>
+  <h3>Unclaimed dividend</h3>
+  <ol>
+    <li>Contact the registrar named on the result (each card links to it) with a valid ID and, if you have them, your old share certificate or CSCS/CHN number. Ask them to update your details and pay the dividend to your bank account (e-dividend mandate).</li>
+    <li>Also check the <a href="https://eportal.sec.gov.ng/non-mandated" target="_blank" rel="noopener">SEC non-mandated dividends search</a>: it covers many more companies than these lists.</li>
+  </ol>
+  <h3>Uncredited pension</h3>
+  <ol>
+    <li><b>Your name is on a PFA's list.</b> Contact that pension fund administrator with your RSA PIN and a valid ID and ask them to credit the contributions to your RSA.</li>
+    <li><b>Your old employer is on PenCom's list.</b> The employer sent money that never reached its staff's RSAs. Ask that employer's HR, or the PFA named on the result, whether your contributions are in it, and give them your RSA PIN.</li>
+  </ol>
+  <h3>The owner has passed on</h3>
+  <p>Entries marked <b>Estate</b> (and any name of a late relative) are claimed by the next of kin or administrators. They usually need the death certificate and letters of administration or probate. Ask the bank, registrar or PFA for its exact list first.</p>
+  <p class="warn">MoneyWey never asks for your PIN, OTP or BVN and never charges for access to your own money. Never pay anyone to "unlock" an account, dividend or pension. Reclaiming your own money from the bank, registrar or PFA is free.</p>
+  <p><a href="https://fi-ubtf.cbn.gov.ng/" target="_blank" rel="noopener">CBN Unclaimed Balances search →</a> · <a href="https://eportal.sec.gov.ng/non-mandated" target="_blank" rel="noopener">SEC unclaimed dividends search →</a></p>
+</section>
 
-  <section class="sources">
+<section class="sources">
     <h2>Lists we search</h2>
     <div id="srcs"></div>
     <h2>Banks with their own lookup</h2>
@@ -63,11 +76,11 @@
       <a href="https://sofritrustmicrofinance.bank/dormantaccounts" target="_blank" rel="noopener">Sofri Trust MFB</a> ·
       <a href="https://ecobank.com/ng/dormant-account" target="_blank" rel="noopener">Ecobank</a> ·
       <a href="https://fi-ubtf.cbn.gov.ng/" target="_blank" rel="noopener">CBN (all banks, moved funds)</a></p>
-    <p class="small">We only show what each bank already published: the name, bank, branch and account type. We drop account numbers and balances on purpose. Is a list missing, or want a name removed? <a href="https://github.com/plastic-dude/moneywey/issues" target="_blank" rel="noopener">Tell us</a>.</p>
+    <p class="small">We only show what each bank, company or pension firm already published: the name, the institution, and the branch, account type or unpaid dividend numbers. We drop account numbers, amounts and balances on purpose. Is a list missing, or want a name removed? <a href="https://github.com/plastic-dude/moneywey/issues" target="_blank" rel="noopener">Tell us</a>.</p>
   </section>
 </main>
 
-<footer class="wrap small">Not affiliated with the CBN or any bank. A match is a lead: always confirm with the bank. Data last gathered <span id="built"></span>.</footer>
+<footer class="wrap small">Not affiliated with the CBN, SEC, PenCom or any bank, company, registrar or PFA. A match is a lead: always confirm with the institution. Data last gathered <span id="built"></span>.</footer>
 <script src="app.js"></script>
 </body>
 </html>

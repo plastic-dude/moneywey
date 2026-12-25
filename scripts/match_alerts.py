@@ -1,6 +1,8 @@
 """Check alert sign-ups against the current index.
 Usage: BLOB_READ_WRITE_TOKEN=... python3 scripts/match_alerts.py
-(Copy the token from Vercel > moneywey > Storage > moneywey-alerts.) Prints who to message and which accounts matched."""
+(Copy the token from Vercel > moneywey > Storage > moneywey-alerts.) Prints who to message and which
+records matched: bank accounts, unclaimed dividends (with the registrar to contact) and uncredited
+pensions (with the PFA), flagging estates of late holders."""
 import os, re, json, urllib.request
 T = os.environ["BLOB_READ_WRITE_TOKEN"]
 req = lambda u: json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"authorization": f"Bearer {T}", "x-api-version": "7"})))
@@ -22,4 +24,8 @@ for b in blobs:
         hits = [r for r in rows if all(any(w.startswith(x) for w in re.findall(r"[A-Z]+", r[0].replace("'", ""))) for x in t)]
         if hits:
             print(f"{s['contact']} ({s['channel']}): {name}")
-            for r in hits[:10]: print("   ", r[0], "·", meta["sources"][r[1]]["bank"], "·", branches[r[2]] if isinstance(r[2], int) and r[2] < len(branches) else r[2])
+            for r in hits[:10]:
+                src = meta["sources"][r[1]]; kind = src.get("kind", "bank")
+                det = branches[r[2]] if isinstance(r[2], int) and r[2] < len(branches) else r[2]
+                via = f"registrar: {src['registrar']}" if src.get("registrar") else ""
+                print("   ", r[0], "·", kind, "·", src["bank"], "·", " · ".join(x for x in (det, via, "ESTATE" if r[3] == "E" else "") if x))

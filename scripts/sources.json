@@ -6,7 +6,8 @@
   "url": "http://accessbankplc.com/access/media/documents/Q1-2026-Dormant-Accounts.pdf",
   "help": "http://www.accessbankplc.com/help/dormant-accounts",
   "file": "access_q1_2026.pdf",
-  "category": "commercial"
+  "category": "commercial",
+  "kind": "bank"
  },
  "access_jan_jun_2026": {
   "bank": "Access Bank",
@@ -15,7 +16,8 @@
   "url": "https://www.accessbankplc.com/access/media/documents/DORMANT-ACCOUNTS-ELIGIBLE-FOR-TRANSFER-IN-THE-NEXT-6-MONTHS_(JAN-JUNE%202026)_V1.1.pdf",
   "help": "http://www.accessbankplc.com/help/dormant-accounts",
   "file": "access_jan_jun_2026.pdf",
-  "category": "commercial"
+  "category": "commercial",
+  "kind": "bank"
  },
  "access_cdms": {
   "bank": "Access Bank",
@@ -24,7 +26,8 @@
   "url": "https://www.accessbankplc.com/access/media/documents/WEBSITE-PUBLISHING-CDMS.pdf",
   "help": "http://www.accessbankplc.com/help/dormant-accounts",
   "file": "access_cdms.pdf",
-  "category": "commercial"
+  "category": "commercial",
+  "kind": "bank"
  },
  "access_v2_6m": {
   "bank": "Access Bank",
@@ -33,7 +36,8 @@
   "url": "https://www.accessbankplc.com/access/media/documents/DORMANT-ACCOUNTS-DUE-FOR-TRANSFER-TO-CBN-IN-THE-NEXT-6-MONTH_V2-0_1-0000.pdf",
   "help": "http://www.accessbankplc.com/help/dormant-accounts",
   "file": "access_v2.pdf",
-  "category": "commercial"
+  "category": "commercial",
+  "kind": "bank"
  },
  "access_remitted": {
   "bank": "Access Bank",
@@ -42,7 +46,8 @@
   "url": "https://www.accessbankplc.com/access/media/documents/Dormant_Account_Remittances_to_CBN_Q3-2024%E2%80%93Q1-2026.pdf",
   "help": "https://fi-ubtf.cbn.gov.ng/",
   "file": "access_remitted.pdf",
-  "category": "commercial"
+  "category": "commercial",
+  "kind": "bank"
  },
  "gtbank_q2_2026": {
   "bank": "GTBank",
@@ -51,7 +56,8 @@
   "url": "https://gtbank-plc.files.svdcdn.com/production/general/List-of-dormant-accounts-moved-to-CBN-as-at-Q2-2026.xlsx?dm=1787071871",
   "help": "https://fi-ubtf.cbn.gov.ng/",
   "file": "gtbank_q2_2026.xlsx",
-  "category": "commercial"
+  "category": "commercial",
+  "kind": "bank"
  },
  "sterling_jan_2027": {
   "bank": "Sterling Bank",
@@ -60,7 +66,8 @@
   "url": "https://sterling.ng/wp-content/uploads/2026/08/ACCOUNTS-ELIGIBLE-FOR-MOVEMENT-IN-JANUARY-2027.xlsx",
   "help": "https://sterling.ng/unclaimed-balances",
   "file": "sterling_jan2027.xlsx",
-  "category": "commercial"
+  "category": "commercial",
+  "kind": "bank"
  },
  "stanchart_sep_2026": {
   "bank": "Standard Chartered",
@@ -69,7 +76,8 @@
   "url": "https://av.sc.com/ng/content/docs/ng-list-of-dormant-accounts.pdf",
   "help": "mailto:clientcare.ng@sc.com",
   "file": "stanchart.pdf",
-  "category": "commercial"
+  "category": "commercial",
+  "kind": "bank"
  },
  "9psb_sep_2026": {
   "bank": "9PSB",
@@ -78,7 +86,8 @@
   "url": "https://9psb.com.ng/wp-content/uploads/2026/11/9PSB-DORMANT-ACCOUNT-AS-AT-30TH-SEPT-2026.xlsx",
   "help": "https://9psb.com.ng/",
   "file": "9psb_sep2026.xlsx",
-  "category": "payment-service"
+  "category": "payment-service",
+  "kind": "bank"
  },
  "fidelity_2025": {
   "bank": "Fidelity Bank",
@@ -87,7 +96,8 @@
   "url": "https://www.fidelitybank.ng/documents/Dormant_Account_above_10_years_2024__18_feb_2025.pdf",
   "help": "https://www.fidelitybank.ng/unclaimed-balances",
   "file": "fidelity_2025.pdf",
-  "category": "commercial"
+  "category": "commercial",
+  "kind": "bank"
  },
  "polaris_q4_2024": {
   "bank": "Polaris Bank",
@@ -96,7 +106,8 @@
   "url": "https://www.polarisbanklimited.com/wp-content/uploads/2025/03/Q4-2024-DORMANT-ACCOUNTS-REGISTER.pdf",
   "help": "https://www.polarisbanklimited.com/dormant-accounts-register",
   "file": "polaris_q4_2024.pdf",
-  "category": "commercial"
+  "category": "commercial",
+  "kind": "bank"
  },
  "stanbic_10y": {
   "bank": "Stanbic IBTC",
@@ -105,7 +116,8 @@
   "url": "https://www.stanbicibtcbank.com/static_file/Nigeria/nigeriabank/Personal/FileDownloads/Stanbic%20IBTC%20Bank%20Dormant%20Accounts/DORMANT%20ACCOUNTS%2010%20YEARS%20AND%20ABOVE.xlsx",
   "help": "https://www.stanbicibtcbank.com/nigeriabank/personal/news/circular-to-all-banks",
   "file": "stanbic_10y.xlsx",
-  "category": "commercial"
+  "category": "commercial",
+  "kind": "bank"
  },
  "stanbic_sep_2026": {
   "bank": "Stanbic IBTC",
@@ -114,7 +126,8 @@
   "url": "https://www.stanbicibtcbank.com/static_file/Nigeria/nigeriabank/Personal/FileDownloads/Stanbic%20IBTC%20Bank%20Dormant%20Accounts/Dormant%20Accounts%2010%20years%20and%20above-%20September%202026.xlsx",
   "help": "https://www.stanbicibtcbank.com/nigeriabank/personal/news/circular-to-all-banks",
   "file": "stanbic_sep2026.xlsx",
-  "category": "commercial"
+  "category": "commercial",
+  "kind": "bank"
  },
  "stanbic_10y_pdf": {
   "bank": "Stanbic IBTC",
@@ -123,7 +136,8 @@
   "url": "https://stanbicibtcbank.com/static_file/Nigeria/nigeriabank/Personal/FileDownloads/Stanbic%20IBTC%20Bank%20Dormant%20Accounts/Stanbic%20IBTC%20Bank%20Dormant%20Accounts%2010%20years%20and%20above.pdf",
   "help": "https://www.stanbicibtcbank.com/nigeriabank/personal/news/circular-to-all-banks",
   "file": "stanbic_10y.pdf",
-  "category": "commercial"
+  "category": "commercial",
+  "kind": "bank"
  },
  "citi_sep_2026": {
   "bank": "Citibank Nigeria",
@@ -132,7 +146,8 @@
   "url": "https://www.citigroup.com/rcs/citigpa/storage/public/citi-nigeria-unclaimed-dormant-fundstransfer-to-cbn-sept2026.pdf",
   "help": "https://fi-ubtf.cbn.gov.ng/",
   "file": "citi_sep2026.pdf",
-  "category": "commercial"
+  "category": "commercial",
+  "kind": "bank"
  },
  "lotus_2026": {
   "bank": "LOTUS Bank",
@@ -141,7 +156,8 @@
   "url": "https://www.lotusbank.com/assets/files/dormantAccounts.json",
   "help": "https://www.lotusbank.com/dormant-account",
   "file": "lotus.json",
-  "category": "non-interest"
+  "category": "non-interest",
+  "kind": "bank"
  },
  "fsdh_dec_2026": {
   "bank": "FSDH Merchant Bank",
@@ -150,7 +166,8 @@
   "url": "https://fsdhmerchantbank.com/wp-content/uploads/2026/12/Dormant-Account-10-Year-Threshold.pdf",
   "help": "https://fsdhmerchantbank.com/wp-content/uploads/2025/11/Dormancy-Reclaim-Notice.pdf",
   "file": "fsdh_dec2026.pdf",
-  "category": "merchant"
+  "category": "merchant",
+  "kind": "bank"
  },
  "advans_2026": {
   "bank": "Advans La Fayette MFB",
@@ -159,6 +176,555 @@
   "url": "https://drive.google.com/uc?export=download&id=1cmj3dJWAnGvdEn7koNBQTQaqORIOZxXG",
   "help": "https://advanslafayette-mfb.com/dormant-accounts/",
   "file": "advans_mfb.pdf",
-  "category": "microfinance"
+  "category": "microfinance",
+  "kind": "bank"
+ },
+ "unilever_2024": {
+  "bank": "Unilever Nigeria",
+  "list": "Unclaimed dividends, 2024 list",
+  "status": "unclaimed",
+  "url": "https://greenwichregistrars.com/wp-content/uploads/2025/04/Unclaimed-Dividends-2024-1.pdf",
+  "help": "https://greenwichregistrars.com/",
+  "file": "greenwich_unilever_2024.pdf",
+  "category": "dividend",
+  "kind": "dividend",
+  "registrar": "Greenwich Registrars",
+  "as_of": "2024"
+ },
+ "pz_2025": {
+  "bank": "PZ Cussons Nigeria",
+  "list": "Unclaimed dividends as at 31 May 2025",
+  "status": "unclaimed",
+  "url": "https://www.pzcussons.com/wp-content/uploads/2025/11/List-of-Unpaid-Dividends.pdf",
+  "help": "https://firstregistrarsnigeria.com/",
+  "file": "pz_2025.pdf",
+  "category": "dividend",
+  "kind": "dividend",
+  "registrar": "First Registrars",
+  "as_of": "31 May 2025"
+ },
+ "sunu_2026": {
+  "bank": "SUNU Assurances Nigeria",
+  "list": "Unpaid dividends as at July 2026",
+  "status": "unclaimed",
+  "url": "https://sunuassurancesnigeria.com/wp-content/uploads/2026/07/UNCLAIMED-DIVIDEND-LIST-AS-AT-JULY-2026.pdf",
+  "help": "https://crescentregistrars.com/",
+  "file": "sunu_2026.pdf",
+  "category": "dividend",
+  "kind": "dividend",
+  "registrar": "Crescent Registrars",
+  "as_of": "Jul 2026"
+ },
+ "guinness_2025": {
+  "bank": "Guinness Nigeria",
+  "list": "Unclaimed dividends, 2025 list (to dividend 95)",
+  "status": "unclaimed",
+  "url": "https://www.guinness-nigeria.com/wp-content/uploads/2026/07/unclaimed-dividends-2025.pdf",
+  "help": "https://veritasregistrars.com/",
+  "file": "guinness_2025.pdf",
+  "category": "dividend",
+  "kind": "dividend",
+  "registrar": "Veritas Registrars",
+  "as_of": "2025"
+ },
+ "mayandbaker_2024": {
+  "bank": "May & Baker Nigeria",
+  "list": "Unclaimed dividends, 2024 list",
+  "status": "unclaimed",
+  "url": "https://veritasregistrars.com/Downloads/MB_Unclaimed_Dividends_List_2024.pdf",
+  "help": "https://veritasregistrars.com/",
+  "file": "veritas_mb_2024.pdf",
+  "category": "dividend",
+  "kind": "dividend",
+  "registrar": "Veritas Registrars",
+  "as_of": "2024"
+ },
+ "vitafoam_2026": {
+  "bank": "Vitafoam Nigeria",
+  "list": "Unpaid dividends, January 2026 list",
+  "status": "unclaimed",
+  "url": "https://corporate.vitafoamng.com/wp-content/uploads/2026/01/VITAFOAM-UNCLAIMED-DIVIDEND.pdf",
+  "help": "https://meristemregistrars.com/",
+  "file": "vitafoam_2026.pdf",
+  "category": "dividend",
+  "kind": "dividend",
+  "registrar": "Meristem Registrars",
+  "as_of": "Jan 2026"
+ },
+ "eterna_2026": {
+  "bank": "Eterna",
+  "list": "Unclaimed dividends as at 17 April 2026",
+  "status": "unclaimed",
+  "url": "https://eternaplc.com/wp-content/uploads/2026/04/Eterna-Plc-Unclaimed-dividend-list.pdf",
+  "help": "https://greenwichregistrars.com/",
+  "file": "eterna_2026.pdf",
+  "category": "dividend",
+  "kind": "dividend",
+  "registrar": "Greenwich Registrars",
+  "as_of": "17 Apr 2026"
+ },
+ "okomu_2025": {
+  "bank": "Okomu Oil Palm",
+  "list": "Unclaimed dividends no. 28 to 39, as at 31 December 2025",
+  "status": "unclaimed",
+  "url": "https://okomunigeria.com/wp-content/uploads/2026/04/Unclaimed-dividends-list-of-shareholders-31122025.pdf",
+  "help": "https://cardinalstoneregistrars.com/",
+  "file": "okomu_2025.pdf",
+  "category": "dividend",
+  "kind": "dividend",
+  "registrar": "CardinalStone Registrars",
+  "as_of": "31 Dec 2025"
+ },
+ "julius_berger_2025": {
+  "bank": "Julius Berger Nigeria",
+  "list": "Unclaimed dividends no. 43 to 47 (2021 to 2025)",
+  "status": "unclaimed",
+  "url": "https://www.julius-berger.com/fileadmin/user_upload/2026.04.09_list_of_ud_2025_digital.pdf",
+  "help": "https://greenwichregistrars.com/",
+  "file": "julius_berger_2025.pdf",
+  "category": "dividend",
+  "kind": "dividend",
+  "registrar": "Greenwich Registrars",
+  "as_of": "2025"
+ },
+ "chi_2019": {
+  "bank": "Consolidated Hallmark Insurance",
+  "list": "Unclaimed dividends, 2019 list",
+  "status": "unclaimed",
+  "url": "https://www.ch-insure.com/wp-content/uploads/2020/08/CHI-2019-UNCLAIMED-DIVIDEND.pdf",
+  "help": "https://meristemregistrars.com/",
+  "file": "chi_2019.pdf",
+  "category": "dividend",
+  "kind": "dividend",
+  "registrar": "Meristem Registrars",
+  "as_of": "2019"
+ },
+ "foodconcepts_2025": {
+  "bank": "Food Concepts",
+  "list": "Unclaimed dividends as at 31 December 2025",
+  "status": "unclaimed",
+  "url": "https://foodconceptsplc.com/wp-content/uploads/2026/04/2025-FOOD-CONCEPTS-UNCLAIMED-DIVIDEND-LIST.pdf",
+  "help": "https://meristemregistrars.com/",
+  "file": "foodconcepts_2025.pdf",
+  "category": "dividend",
+  "kind": "dividend",
+  "registrar": "Meristem Registrars",
+  "as_of": "31 Dec 2025"
+ },
+ "guinea_ins_div9": {
+  "bank": "Guinea Insurance",
+  "list": "Unclaimed dividend no. 9",
+  "status": "unclaimed",
+  "url": "https://cardinalstoneregistrars.com/unclaimed/GUINEA_INSURANCE_UNCLAIMED_DIV_LIST.htm",
+  "help": "https://cardinalstoneregistrars.com/",
+  "file": "cardinalstone_guinea_ins.htm",
+  "category": "dividend",
+  "kind": "dividend",
+  "registrar": "CardinalStone Registrars",
+  "as_of": ""
+ },
+ "royalex_2024": {
+  "bank": "Royal Exchange Assurance Nigeria",
+  "list": "Unclaimed dividends as at 30 September 2024",
+  "status": "unclaimed",
+  "url": "https://cardinalstoneregistrars.com/unclaimed/Royalexunclaimed24.htm",
+  "help": "https://cardinalstoneregistrars.com/",
+  "file": "cardinalstone_royalex_2024.htm",
+  "category": "dividend",
+  "kind": "dividend",
+  "registrar": "CardinalStone Registrars",
+  "as_of": "30 Sep 2024"
+ },
+ "lafarge_2023": {
+  "bank": "Lafarge Africa",
+  "list": "Unclaimed dividends no. 39 and 40, as at 31 December 2023",
+  "status": "unclaimed",
+  "url": "https://www.lafarge.com.ng/sites/nigeria/files/2024-04/lafarge-africa-plc-2023-unclaimed-dividend-list.pdf",
+  "help": "https://cardinalstoneregistrars.com/",
+  "file": "lafarge_2023.pdf",
+  "category": "dividend",
+  "kind": "dividend",
+  "registrar": "CardinalStone Registrars",
+  "as_of": "31 Dec 2023"
+ },
+ "penop_access_pensions": {
+  "bank": "Access Pensions (now Access ARM Pensions)",
+  "list": "Workers with uncredited contributions in the Transitional Contribution Fund (PenOp list, Sept 2023)",
+  "status": "uncredited",
+  "url": "https://cdn.prod.website-files.com/65351b68e8c30aa8c2e0a6cc/65351b68e8c30aa8c2e0a8d3_Access-Pensions.pdf",
+  "help": "https://www.penop.com.ng/list-of-employees",
+  "file": "penop_tcf_Access-Pensions.pdf",
+  "category": "pension",
+  "kind": "pension",
+  "as_of": "Sep 2023"
+ },
+ "penop_crusader_sterling_pensions": {
+  "bank": "CrusaderSterling Pensions",
+  "list": "Workers with uncredited contributions in the Transitional Contribution Fund (PenOp list, Sept 2023)",
+  "status": "uncredited",
+  "url": "https://cdn.prod.website-files.com/65351b68e8c30aa8c2e0a6cc/65351b68e8c30aa8c2e0a8ef_Crusader-Sterling-Pensions.pdf",
+  "help": "https://www.penop.com.ng/list-of-employees",
+  "file": "penop_tcf_Crusader-Sterling-Pensions.pdf",
+  "category": "pension",
+  "kind": "pension",
+  "as_of": "Sep 2023"
+ },
+ "penop_fcmb_pensions": {
+  "bank": "FCMB Pensions",
+  "list": "Workers with uncredited contributions in the Transitional Contribution Fund (PenOp list, Sept 2023)",
+  "status": "uncredited",
+  "url": "https://cdn.prod.website-files.com/65351b68e8c30aa8c2e0a6cc/65351b68e8c30aa8c2e0a8f0_FCMB-Pensions.pdf",
+  "help": "https://www.penop.com.ng/list-of-employees",
+  "file": "penop_tcf_FCMB-Pensions.pdf",
+  "category": "pension",
+  "kind": "pension",
+  "as_of": "Sep 2023"
+ },
+ "penop_fidelity_pension_managers_limited": {
+  "bank": "Fidelity Pension Managers",
+  "list": "Workers with uncredited contributions in the Transitional Contribution Fund (PenOp list, Sept 2023)",
+  "status": "uncredited",
+  "url": "https://cdn.prod.website-files.com/65351b68e8c30aa8c2e0a6cc/65351b68e8c30aa8c2e0a8d5_Fidelity-Pension-Managers-Limited.pdf",
+  "help": "https://www.penop.com.ng/list-of-employees",
+  "file": "penop_tcf_Fidelity-Pension-Managers-Limited.pdf",
+  "category": "pension",
+  "kind": "pension",
+  "as_of": "Sep 2023"
+ },
+ "penop_gtco_tcf": {
+  "bank": "Guaranty Trust Pension Managers",
+  "list": "Workers with uncredited contributions in the Transitional Contribution Fund (PenOp list, Sept 2023)",
+  "status": "uncredited",
+  "url": "https://cdn.prod.website-files.com/65351b68e8c30aa8c2e0a6cc/65351b68e8c30aa8c2e0a8d2_GTCO-TCF.pdf",
+  "help": "https://www.penop.com.ng/list-of-employees",
+  "file": "penop_tcf_GTCO-TCF.pdf",
+  "category": "pension",
+  "kind": "pension",
+  "as_of": "Sep 2023"
+ },
+ "penop_leadway_pensure_limited": {
+  "bank": "Leadway Pensure PFA",
+  "list": "Workers with uncredited contributions in the Transitional Contribution Fund (PenOp list, Sept 2023)",
+  "status": "uncredited",
+  "url": "https://cdn.prod.website-files.com/65351b68e8c30aa8c2e0a6cc/65351b68e8c30aa8c2e0a8d6_Leadway-Pensure-Limited.pdf",
+  "help": "https://www.penop.com.ng/list-of-employees",
+  "file": "penop_tcf_Leadway-Pensure-Limited.pdf",
+  "category": "pension",
+  "kind": "pension",
+  "as_of": "Sep 2023"
+ },
+ "penop_nlpc_pfa_3": {
+  "bank": "NLPC Pension Fund Administrators",
+  "list": "Workers with uncredited contributions in the Transitional Contribution Fund (PenOp list, Sept 2023)",
+  "status": "uncredited",
+  "url": "https://cdn.prod.website-files.com/65351b68e8c30aa8c2e0a6cc/65351b68e8c30aa8c2e0a8eb_NLPC-PFA-3.pdf",
+  "help": "https://www.penop.com.ng/list-of-employees",
+  "file": "penop_tcf_NLPC-PFA-3.pdf",
+  "category": "pension",
+  "kind": "pension",
+  "as_of": "Sep 2023"
+ },
+ "penop_norrenberger_pension_limited": {
+  "bank": "Norrenberger Pensions",
+  "list": "Workers with uncredited contributions in the Transitional Contribution Fund (PenOp list, Sept 2023)",
+  "status": "uncredited",
+  "url": "https://cdn.prod.website-files.com/65351b68e8c30aa8c2e0a6cc/65351b68e8c30aa8c2e0a8e9_Norrenberger-Pension-Limited.pdf",
+  "help": "https://www.penop.com.ng/list-of-employees",
+  "file": "penop_tcf_Norrenberger-Pension-Limited.pdf",
+  "category": "pension",
+  "kind": "pension",
+  "as_of": "Sep 2023"
+ },
+ "penop_oak_pfa_min": {
+  "bank": "OAK Pensions",
+  "list": "Workers with uncredited contributions in the Transitional Contribution Fund (PenOp list, Sept 2023)",
+  "status": "uncredited",
+  "url": "https://cdn.prod.website-files.com/65351b68e8c30aa8c2e0a6cc/65351b68e8c30aa8c2e0a8d9_OAK-PFA-min.pdf",
+  "help": "https://www.penop.com.ng/list-of-employees",
+  "file": "penop_tcf_OAK-PFA-min.pdf",
+  "category": "pension",
+  "kind": "pension",
+  "as_of": "Sep 2023"
+ },
+ "penop_premium_pensions_limited": {
+  "bank": "Premium Pension",
+  "list": "Workers with uncredited contributions in the Transitional Contribution Fund (PenOp list, Sept 2023)",
+  "status": "uncredited",
+  "url": "https://cdn.prod.website-files.com/65351b68e8c30aa8c2e0a6cc/65351b68e8c30aa8c2e0a8ec_PREMIUM-PENSIONS-LIMITED.pdf",
+  "help": "https://www.penop.com.ng/list-of-employees",
+  "file": "penop_tcf_PREMIUM-PENSIONS-LIMITED.pdf",
+  "category": "pension",
+  "kind": "pension",
+  "as_of": "Sep 2023"
+ },
+ "penop_radix_pension_tcf": {
+  "bank": "Radix Pension Managers",
+  "list": "Workers with uncredited contributions in the Transitional Contribution Fund (PenOp list, Sept 2023)",
+  "status": "uncredited",
+  "url": "https://cdn.prod.website-files.com/65351b68e8c30aa8c2e0a6cc/65351b68e8c30aa8c2e0a8d8_RADIX-PENSION-TCF.pdf",
+  "help": "https://www.penop.com.ng/list-of-employees",
+  "file": "penop_tcf_RADIX-PENSION-TCF.pdf",
+  "category": "pension",
+  "kind": "pension",
+  "as_of": "Sep 2023"
+ },
+ "penop_stanbic_ibtc": {
+  "bank": "Stanbic IBTC Pension Managers",
+  "list": "Workers with uncredited contributions in the Transitional Contribution Fund (PenOp list, Sept 2023)",
+  "status": "uncredited",
+  "url": "https://cdn.prod.website-files.com/65351b68e8c30aa8c2e0a6cc/65351b68e8c30aa8c2e0a8f1_Stanbic-IBTC.pdf",
+  "help": "https://www.penop.com.ng/list-of-employees",
+  "file": "penop_tcf_Stanbic-IBTC.pdf",
+  "category": "pension",
+  "kind": "pension",
+  "as_of": "Sep 2023"
+ },
+ "penop_tangerine_apt_pensions": {
+  "bank": "Tangerine APT Pensions",
+  "list": "Workers with uncredited contributions in the Transitional Contribution Fund (PenOp list, Sept 2023)",
+  "status": "uncredited",
+  "url": "https://cdn.prod.website-files.com/65351b68e8c30aa8c2e0a6cc/65351b68e8c30aa8c2e0a8ed_TANGERINE-APT-PENSIONS.pdf",
+  "help": "https://www.penop.com.ng/list-of-employees",
+  "file": "penop_tcf_TANGERINE-APT-PENSIONS.pdf",
+  "category": "pension",
+  "kind": "pension",
+  "as_of": "Sep 2023"
+ },
+ "penop_trustfund_pensions_ltd": {
+  "bank": "Trustfund Pensions",
+  "list": "Workers with uncredited contributions in the Transitional Contribution Fund (PenOp list, Sept 2023)",
+  "status": "uncredited",
+  "url": "https://cdn.prod.website-files.com/65351b68e8c30aa8c2e0a6cc/65351b68e8c30aa8c2e0a8ee_TRUSTFUND-PENSIONS-LTD.pdf",
+  "help": "https://www.penop.com.ng/list-of-employees",
+  "file": "penop_tcf_TRUSTFUND-PENSIONS-LTD.pdf",
+  "category": "pension",
+  "kind": "pension",
+  "as_of": "Sep 2023"
+ },
+ "penop_veritas_glanvills_pfa": {
+  "bank": "Veritas Glanvills Pensions",
+  "list": "Workers with uncredited contributions in the Transitional Contribution Fund (PenOp list, Sept 2023)",
+  "status": "uncredited",
+  "url": "https://cdn.prod.website-files.com/65351b68e8c30aa8c2e0a6cc/65351b68e8c30aa8c2e0a8d7_Veritas-Glanvills-PFA.pdf",
+  "help": "https://www.penop.com.ng/list-of-employees",
+  "file": "penop_tcf_Veritas-Glanvills-PFA.pdf",
+  "category": "pension",
+  "kind": "pension",
+  "as_of": "Sep 2023"
+ },
+ "stanbicpension_2026": {
+  "bank": "Stanbic IBTC Pension Managers",
+  "list": "Beneficiaries of uncredited contributions, October 2026",
+  "status": "uncredited",
+  "url": "https://www.stanbicibtcpension.com/static_file/Nigeria/nigeriapensionmanagers/Documents/Downloads/PDFs/UNCREDITED_CONTRIBUTIONS_BENEFICIARIES.pdf",
+  "help": "https://www.stanbicibtcpension.com/",
+  "file": "stanbicpension_uncredited_beneficiaries_2026.pdf",
+  "category": "pension",
+  "kind": "pension",
+  "as_of": "Oct 2026"
+ },
+ "pencom_emp_access_arm": {
+  "bank": "AccessARM Pensions",
+  "list": "Employers whose remitted contributions were not credited to staff RSAs (PenCom 2026 list)",
+  "status": "employer",
+  "url": "https://www.pencom.gov.ng/wp-content/uploads/2026/04/UNCREDITED-CONTIBUTION-EMPLOYERS-LIST-2026.xlsx",
+  "help": "https://www.pencom.gov.ng/",
+  "file": "pencom_uncredited_employers_2026.xlsx",
+  "sheet": "ACCESS ARM",
+  "category": "pension-employer",
+  "kind": "pension-employer",
+  "as_of": "Apr 2026"
+ },
+ "pencom_emp_cardinalstone": {
+  "bank": "CardinalStone Pensions",
+  "list": "Employers whose remitted contributions were not credited to staff RSAs (PenCom 2026 list)",
+  "status": "employer",
+  "url": "https://www.pencom.gov.ng/wp-content/uploads/2026/04/UNCREDITED-CONTIBUTION-EMPLOYERS-LIST-2026.xlsx",
+  "help": "https://www.pencom.gov.ng/",
+  "file": "pencom_uncredited_employers_2026.xlsx",
+  "sheet": "CARDINALSTONE",
+  "category": "pension-employer",
+  "kind": "pension-employer",
+  "as_of": "Apr 2026"
+ },
+ "pencom_emp_citizens": {
+  "bank": "Citizens Pension",
+  "list": "Employers whose remitted contributions were not credited to staff RSAs (PenCom 2026 list)",
+  "status": "employer",
+  "url": "https://www.pencom.gov.ng/wp-content/uploads/2026/04/UNCREDITED-CONTIBUTION-EMPLOYERS-LIST-2026.xlsx",
+  "help": "https://www.pencom.gov.ng/",
+  "file": "pencom_uncredited_employers_2026.xlsx",
+  "sheet": "CITIZENS",
+  "category": "pension-employer",
+  "kind": "pension-employer",
+  "as_of": "Apr 2026"
+ },
+ "pencom_emp_crusadersterling": {
+  "bank": "CrusaderSterling Pensions",
+  "list": "Employers whose remitted contributions were not credited to staff RSAs (PenCom 2026 list)",
+  "status": "employer",
+  "url": "https://www.pencom.gov.ng/wp-content/uploads/2026/04/UNCREDITED-CONTIBUTION-EMPLOYERS-LIST-2026.xlsx",
+  "help": "https://www.pencom.gov.ng/",
+  "file": "pencom_uncredited_employers_2026.xlsx",
+  "sheet": "CRUSADERSTERLING",
+  "category": "pension-employer",
+  "kind": "pension-employer",
+  "as_of": "Apr 2026"
+ },
+ "pencom_emp_fcmb": {
+  "bank": "FCMB Pensions",
+  "list": "Employers whose remitted contributions were not credited to staff RSAs (PenCom 2026 list)",
+  "status": "employer",
+  "url": "https://www.pencom.gov.ng/wp-content/uploads/2026/04/UNCREDITED-CONTIBUTION-EMPLOYERS-LIST-2026.xlsx",
+  "help": "https://www.pencom.gov.ng/",
+  "file": "pencom_uncredited_employers_2026.xlsx",
+  "sheet": "FCMB ",
+  "category": "pension-employer",
+  "kind": "pension-employer",
+  "as_of": "Apr 2026"
+ },
+ "pencom_emp_fidelity": {
+  "bank": "Fidelity Pension Managers",
+  "list": "Employers whose remitted contributions were not credited to staff RSAs (PenCom 2026 list)",
+  "status": "employer",
+  "url": "https://www.pencom.gov.ng/wp-content/uploads/2026/04/UNCREDITED-CONTIBUTION-EMPLOYERS-LIST-2026.xlsx",
+  "help": "https://www.pencom.gov.ng/",
+  "file": "pencom_uncredited_employers_2026.xlsx",
+  "sheet": "FIDELITY",
+  "category": "pension-employer",
+  "kind": "pension-employer",
+  "as_of": "Apr 2026"
+ },
+ "pencom_emp_gt": {
+  "bank": "Guaranty Trust Pension Managers",
+  "list": "Employers whose remitted contributions were not credited to staff RSAs (PenCom 2026 list)",
+  "status": "employer",
+  "url": "https://www.pencom.gov.ng/wp-content/uploads/2026/04/UNCREDITED-CONTIBUTION-EMPLOYERS-LIST-2026.xlsx",
+  "help": "https://www.pencom.gov.ng/",
+  "file": "pencom_uncredited_employers_2026.xlsx",
+  "sheet": "GT",
+  "category": "pension-employer",
+  "kind": "pension-employer",
+  "as_of": "Apr 2026"
+ },
+ "pencom_emp_norrenberger": {
+  "bank": "Norrenberger Pensions",
+  "list": "Employers whose remitted contributions were not credited to staff RSAs (PenCom 2026 list)",
+  "status": "employer",
+  "url": "https://www.pencom.gov.ng/wp-content/uploads/2026/04/UNCREDITED-CONTIBUTION-EMPLOYERS-LIST-2026.xlsx",
+  "help": "https://www.pencom.gov.ng/",
+  "file": "pencom_uncredited_employers_2026.xlsx",
+  "sheet": "NORRENBERGER ",
+  "category": "pension-employer",
+  "kind": "pension-employer",
+  "as_of": "Apr 2026"
+ },
+ "pencom_emp_nlpc": {
+  "bank": "NLPC Pension Fund Administrators",
+  "list": "Employers whose remitted contributions were not credited to staff RSAs (PenCom 2026 list)",
+  "status": "employer",
+  "url": "https://www.pencom.gov.ng/wp-content/uploads/2026/04/UNCREDITED-CONTIBUTION-EMPLOYERS-LIST-2026.xlsx",
+  "help": "https://www.pencom.gov.ng/",
+  "file": "pencom_uncredited_employers_2026.xlsx",
+  "sheet": "NLPC",
+  "category": "pension-employer",
+  "kind": "pension-employer",
+  "as_of": "Apr 2026"
+ },
+ "pencom_emp_leadway": {
+  "bank": "Leadway Pensure PFA",
+  "list": "Employers whose remitted contributions were not credited to staff RSAs (PenCom 2026 list)",
+  "status": "employer",
+  "url": "https://www.pencom.gov.ng/wp-content/uploads/2026/04/UNCREDITED-CONTIBUTION-EMPLOYERS-LIST-2026.xlsx",
+  "help": "https://www.pencom.gov.ng/",
+  "file": "pencom_uncredited_employers_2026.xlsx",
+  "sheet": "LEADWAY",
+  "category": "pension-employer",
+  "kind": "pension-employer",
+  "as_of": "Apr 2026"
+ },
+ "pencom_emp_oak": {
+  "bank": "OAK Pensions",
+  "list": "Employers whose remitted contributions were not credited to staff RSAs (PenCom 2026 list)",
+  "status": "employer",
+  "url": "https://www.pencom.gov.ng/wp-content/uploads/2026/04/UNCREDITED-CONTIBUTION-EMPLOYERS-LIST-2026.xlsx",
+  "help": "https://www.pencom.gov.ng/",
+  "file": "pencom_uncredited_employers_2026.xlsx",
+  "sheet": "OAK",
+  "category": "pension-employer",
+  "kind": "pension-employer",
+  "as_of": "Apr 2026"
+ },
+ "pencom_emp_pal": {
+  "bank": "Pensions Alliance",
+  "list": "Employers whose remitted contributions were not credited to staff RSAs (PenCom 2026 list)",
+  "status": "employer",
+  "url": "https://www.pencom.gov.ng/wp-content/uploads/2026/04/UNCREDITED-CONTIBUTION-EMPLOYERS-LIST-2026.xlsx",
+  "help": "https://www.pencom.gov.ng/",
+  "file": "pencom_uncredited_employers_2026.xlsx",
+  "sheet": "PAL",
+  "category": "pension-employer",
+  "kind": "pension-employer",
+  "as_of": "Apr 2026"
+ },
+ "pencom_emp_premium": {
+  "bank": "Premium Pension",
+  "list": "Employers whose remitted contributions were not credited to staff RSAs (PenCom 2026 list)",
+  "status": "employer",
+  "url": "https://www.pencom.gov.ng/wp-content/uploads/2026/04/UNCREDITED-CONTIBUTION-EMPLOYERS-LIST-2026.xlsx",
+  "help": "https://www.pencom.gov.ng/",
+  "file": "pencom_uncredited_employers_2026.xlsx",
+  "sheet": "PREMIUM",
+  "category": "pension-employer",
+  "kind": "pension-employer",
+  "as_of": "Apr 2026"
+ },
+ "pencom_emp_stanbic_ibtc": {
+  "bank": "Stanbic IBTC Pension Managers",
+  "list": "Employers whose remitted contributions were not credited to staff RSAs (PenCom 2026 list)",
+  "status": "employer",
+  "url": "https://www.pencom.gov.ng/wp-content/uploads/2026/04/UNCREDITED-CONTIBUTION-EMPLOYERS-LIST-2026.xlsx",
+  "help": "https://www.pencom.gov.ng/",
+  "file": "pencom_uncredited_employers_2026.xlsx",
+  "sheet": "STANBIC IBTC ",
+  "category": "pension-employer",
+  "kind": "pension-employer",
+  "as_of": "Apr 2026"
+ },
+ "pencom_emp_trustfund": {
+  "bank": "Trustfund Pensions",
+  "list": "Employers whose remitted contributions were not credited to staff RSAs (PenCom 2026 list)",
+  "status": "employer",
+  "url": "https://www.pencom.gov.ng/wp-content/uploads/2026/04/UNCREDITED-CONTIBUTION-EMPLOYERS-LIST-2026.xlsx",
+  "help": "https://www.pencom.gov.ng/",
+  "file": "pencom_uncredited_employers_2026.xlsx",
+  "sheet": "TRUSTFUND",
+  "category": "pension-employer",
+  "kind": "pension-employer",
+  "as_of": "Apr 2026"
+ },
+ "pencom_emp_tangerine": {
+  "bank": "Tangerine APT Pensions",
+  "list": "Employers whose remitted contributions were not credited to staff RSAs (PenCom 2026 list)",
+  "status": "employer",
+  "url": "https://www.pencom.gov.ng/wp-content/uploads/2026/04/UNCREDITED-CONTIBUTION-EMPLOYERS-LIST-2026.xlsx",
+  "help": "https://www.pencom.gov.ng/",
+  "file": "pencom_uncredited_employers_2026.xlsx",
+  "sheet": "TANGERINE",
+  "category": "pension-employer",
+  "kind": "pension-employer",
+  "as_of": "Apr 2026"
+ },
+ "pencom_emp_veritas": {
+  "bank": "Veritas Glanvills Pensions",
+  "list": "Employers whose remitted contributions were not credited to staff RSAs (PenCom 2026 list)",
+  "status": "employer",
+  "url": "https://www.pencom.gov.ng/wp-content/uploads/2026/04/UNCREDITED-CONTIBUTION-EMPLOYERS-LIST-2026.xlsx",
+  "help": "https://www.pencom.gov.ng/",
+  "file": "pencom_uncredited_employers_2026.xlsx",
+  "sheet": "VERITAS",
+  "category": "pension-employer",
+  "kind": "pension-employer",
+  "as_of": "Apr 2026"
  }
 }

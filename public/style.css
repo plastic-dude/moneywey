@@ -29,3 +29,10 @@ a{color:var(--g)}
 .af textarea,.af input:not([type=checkbox]){font:inherit;padding:12px;border:1px solid var(--line);border-radius:10px;width:100%}
 .af button{border:0;background:var(--g);color:#fff;font-weight:700;font-size:16px;padding:12px;border-radius:10px;cursor:pointer}
 .sources h3{font-size:15px;margin:18px 0 6px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}.chips[hidden]{display:none}
+.chips button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer;color:var(--ink)}
+.chips button.on{background:var(--g);border-color:var(--g);color:#fff;font-weight:700}
+.unclaimed{background:#efe9fb;color:#4b2a8a}.uncredited,.employer{background:#e6f1fb;color:#14507a}
+.badge.estate{background:#f3ece4;color:#6b4a22;margin-left:6px}
+.how h3{font-size:16px;margin:18px 0 6px}

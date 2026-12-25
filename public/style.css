@@ -28,3 +28,4 @@ a{color:var(--g)}
 .af{display:grid;gap:10px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
 .af textarea,.af input:not([type=checkbox]){font:inherit;padding:12px;border:1px solid var(--line);border-radius:10px;width:100%}
 .af button{border:0;background:var(--g);color:#fff;font-weight:700;font-size:16px;padding:12px;border-radius:10px;cursor:pointer}
+.sources h3{font-size:15px;margin:18px 0 6px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}

@@ -1,14 +1,27 @@
 #!/usr/bin/env bash
-# Download every bank list in sources.json, convert PDFs to text, rebuild the index.
-set -euo pipefail
+# Download every list in scripts/sources.json (each entry's `url` -> raw/<file>),
+# convert PDFs to text with pdftotext -layout, then rebuild public/data.
+# Needs: curl, pdftotext (poppler-utils), python3 + openpyxl.
+# A download that fails keeps the previous copy in raw/ so one flaky bank site
+# doesn't empty the index.
+set -uo pipefail
 cd "$(dirname "$0")/.."
 mkdir -p raw
-python3 - <<'P'
-import json,subprocess
-names={"access_q1_2026":"access_q1_2026.pdf","access_jan_jun_2026":"access_jan_jun_2026.pdf","access_cdms":"access_cdms.pdf","gtbank_q2_2026":"gtbank_q2_2026.xlsx","sterling_jan_2027":"sterling_jan2027.xlsx","stanchart_sep_2026":"stanchart.pdf","9psb_sep_2026":"9psb_sep2026.xlsx"}
-for k,v in json.load(open("scripts/sources.json")).items():
-    subprocess.run(["curl","-sL","-A","Mozilla/5.0","--max-time","300","-o","raw/"+names[k],v["url"]],check=False)
-P
-for f in raw/*.pdf; do pdftotext -layout "$f" "${f%.pdf}.txt"; done
-rm -rf public/data
+UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
+python3 -c 'import json
+for k,v in json.load(open("scripts/sources.json")).items(): print(v["file"], v["url"])' |
+while read -r file url; do
+  tmp="raw/.$file.part"
+  code=$(curl -sL -A "$UA" --max-time 600 -o "$tmp" -w '%{http_code}' "$url")
+  kind=$(file -b "$tmp" 2>/dev/null)
+  if [ "$code" = 200 ] && ! echo "$kind" | grep -qi '^HTML'; then
+    mv "$tmp" "raw/$file"; echo "ok    $file"
+  else
+    rm -f "$tmp"; echo "FAIL  $file (HTTP $code, $kind) - keeping previous copy" >&2
+  fi
+done
+for f in raw/*.pdf; do
+  [ -e "$f" ] || continue
+  [ "${f%.pdf}.txt" -nt "$f" ] || pdftotext -layout "$f" "${f%.pdf}.txt"
+done
 BUILT="$(date -u +'%d %b %Y')" python3 scripts/build_index.py raw public/data

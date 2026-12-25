@@ -1,5 +1,25 @@
 {
- "total": 391266,
+ "total": 849684,
+ "banks": 12,
+ "categories": {
+  "commercial": 8,
+  "payment-service": 1,
+  "non-interest": 1,
+  "merchant": 1,
+  "microfinance": 1
+ },
+ "split": [
+  "AB",
+  "AD",
+  "BA",
+  "CH",
+  "CO",
+  "MA",
+  "MO",
+  "MU",
+  "OL",
+  "SA"
+ ],
  "sources": [
   {
    "bank": "Access Bank",
@@ -7,8 +27,9 @@
    "status": "pending",
    "url": "http://accessbankplc.com/access/media/documents/Q1-2026-Dormant-Accounts.pdf",
    "help": "http://www.accessbankplc.com/help/dormant-accounts",
+   "category": "commercial",
    "id": "access_q1_2026",
-   "count": 227093
+   "count": 226817
   },
   {
    "bank": "Access Bank",
@@ -16,8 +37,9 @@
    "status": "pending",
    "url": "https://www.accessbankplc.com/access/media/documents/DORMANT-ACCOUNTS-ELIGIBLE-FOR-TRANSFER-IN-THE-NEXT-6-MONTHS_(JAN-JUNE%202026)_V1.1.pdf",
    "help": "http://www.accessbankplc.com/help/dormant-accounts",
+   "category": "commercial",
    "id": "access_jan_jun_2026",
-   "count": 11478
+   "count": 11039
   },
   {
    "bank": "Access Bank",
@@ -25,8 +47,29 @@
    "status": "pending",
    "url": "https://www.accessbankplc.com/access/media/documents/WEBSITE-PUBLISHING-CDMS.pdf",
    "help": "http://www.accessbankplc.com/help/dormant-accounts",
+   "category": "commercial",
    "id": "access_cdms",
-   "count": 7126
+   "count": 7125
+  },
+  {
+   "bank": "Access Bank",
+   "list": "Dormant accounts due for transfer to CBN in the next 6 months (earlier edition)",
+   "status": "pending",
+   "url": "https://www.accessbankplc.com/access/media/documents/DORMANT-ACCOUNTS-DUE-FOR-TRANSFER-TO-CBN-IN-THE-NEXT-6-MONTH_V2-0_1-0000.pdf",
+   "help": "http://www.accessbankplc.com/help/dormant-accounts",
+   "category": "commercial",
+   "id": "access_v2_6m",
+   "count": 12674
+  },
+  {
+   "bank": "Access Bank",
+   "list": "Dormant accounts remitted to CBN, Q3 2024 to Q1 2026",
+   "status": "moved",
+   "url": "https://www.accessbankplc.com/access/media/documents/Dormant_Account_Remittances_to_CBN_Q3-2024%E2%80%93Q1-2026.pdf",
+   "help": "https://fi-ubtf.cbn.gov.ng/",
+   "category": "commercial",
+   "id": "access_remitted",
+   "count": 103947
   },
   {
    "bank": "GTBank",
@@ -34,6 +77,7 @@
    "status": "moved",
    "url": "https://gtbank-plc.files.svdcdn.com/production/general/List-of-dormant-accounts-moved-to-CBN-as-at-Q2-2026.xlsx?dm=1787071871",
    "help": "https://fi-ubtf.cbn.gov.ng/",
+   "category": "commercial",
    "id": "gtbank_q2_2026",
    "count": 2721
   },
@@ -43,6 +87,7 @@
    "status": "pending",
    "url": "https://sterling.ng/wp-content/uploads/2026/08/ACCOUNTS-ELIGIBLE-FOR-MOVEMENT-IN-JANUARY-2027.xlsx",
    "help": "https://sterling.ng/unclaimed-balances",
+   "category": "commercial",
    "id": "sterling_jan_2027",
    "count": 622
   },
@@ -52,6 +97,7 @@
    "status": "dormant",
    "url": "https://av.sc.com/ng/content/docs/ng-list-of-dormant-accounts.pdf",
    "help": "mailto:clientcare.ng@sc.com",
+   "category": "commercial",
    "id": "stanchart_sep_2026",
    "count": 792
   },
@@ -61,8 +107,9 @@
    "status": "dormant",
    "url": "https://9psb.com.ng/wp-content/uploads/2026/11/9PSB-DORMANT-ACCOUNT-AS-AT-30TH-SEPT-2026.xlsx",
    "help": "https://9psb.com.ng/",
+   "category": "payment-service",
    "id": "9psb_sep_2026",
-   "count": 80356
+   "count": 77906
   },
   {
    "bank": "Fidelity Bank",
@@ -70,8 +117,9 @@
    "status": "pending",
    "url": "https://www.fidelitybank.ng/documents/Dormant_Account_above_10_years_2024__18_feb_2025.pdf",
    "help": "https://www.fidelitybank.ng/unclaimed-balances",
+   "category": "commercial",
    "id": "fidelity_2025",
-   "count": 46139
+   "count": 46089
   },
   {
    "bank": "Polaris Bank",
@@ -79,8 +127,9 @@
    "status": "pending",
    "url": "https://www.polarisbanklimited.com/wp-content/uploads/2025/03/Q4-2024-DORMANT-ACCOUNTS-REGISTER.pdf",
    "help": "https://www.polarisbanklimited.com/dormant-accounts-register",
+   "category": "commercial",
    "id": "polaris_q4_2024",
-   "count": 2453
+   "count": 2452
   },
   {
    "bank": "Stanbic IBTC",
@@ -88,8 +137,9 @@
    "status": "pending",
    "url": "https://www.stanbicibtcbank.com/static_file/Nigeria/nigeriabank/Personal/FileDownloads/Stanbic%20IBTC%20Bank%20Dormant%20Accounts/DORMANT%20ACCOUNTS%2010%20YEARS%20AND%20ABOVE.xlsx",
    "help": "https://www.stanbicibtcbank.com/nigeriabank/personal/news/circular-to-all-banks",
+   "category": "commercial",
    "id": "stanbic_10y",
-   "count": 9995
+   "count": 9989
   },
   {
    "bank": "Stanbic IBTC",
@@ -97,9 +147,60 @@
    "status": "pending",
    "url": "https://www.stanbicibtcbank.com/static_file/Nigeria/nigeriabank/Personal/FileDownloads/Stanbic%20IBTC%20Bank%20Dormant%20Accounts/Dormant%20Accounts%2010%20years%20and%20above-%20September%202026.xlsx",
    "help": "https://www.stanbicibtcbank.com/nigeriabank/personal/news/circular-to-all-banks",
+   "category": "commercial",
    "id": "stanbic_sep_2026",
-   "count": 2491
+   "count": 2489
+  },
+  {
+   "bank": "Stanbic IBTC",
+   "list": "Dormant accounts 10 years and above (full PDF register)",
+   "status": "pending",
+   "url": "https://stanbicibtcbank.com/static_file/Nigeria/nigeriabank/Personal/FileDownloads/Stanbic%20IBTC%20Bank%20Dormant%20Accounts/Stanbic%20IBTC%20Bank%20Dormant%20Accounts%2010%20years%20and%20above.pdf",
+   "help": "https://www.stanbicibtcbank.com/nigeriabank/personal/news/circular-to-all-banks",
+   "category": "commercial",
+   "id": "stanbic_10y_pdf",
+   "count": 22968
+  },
+  {
+   "bank": "Citibank Nigeria",
+   "list": "Unclaimed funds due for transfer to CBN in September 2026",
+   "status": "moved",
+   "url": "https://www.citigroup.com/rcs/citigpa/storage/public/citi-nigeria-unclaimed-dormant-fundstransfer-to-cbn-sept2026.pdf",
+   "help": "https://fi-ubtf.cbn.gov.ng/",
+   "category": "commercial",
+   "id": "citi_sep_2026",
+   "count": 34
+  },
+  {
+   "bank": "LOTUS Bank",
+   "list": "Dormant accounts register (website search data)",
+   "status": "dormant",
+   "url": "https://www.lotusbank.com/assets/files/dormantAccounts.json",
+   "help": "https://www.lotusbank.com/dormant-account",
+   "category": "non-interest",
+   "id": "lotus_2026",
+   "count": 315707
+  },
+  {
+   "bank": "FSDH Merchant Bank",
+   "list": "Dormant accounts at the 10-year threshold (Dec 2026)",
+   "status": "pending",
+   "url": "https://fsdhmerchantbank.com/wp-content/uploads/2026/12/Dormant-Account-10-Year-Threshold.pdf",
+   "help": "https://fsdhmerchantbank.com/wp-content/uploads/2025/11/Dormancy-Reclaim-Notice.pdf",
+   "category": "merchant",
+   "id": "fsdh_dec_2026",
+   "count": 76
+  },
+  {
+   "bank": "Advans La Fayette MFB",
+   "list": "Dormant accounts held by the bank",
+   "status": "dormant",
+   "url": "https://drive.google.com/uc?export=download&id=1cmj3dJWAnGvdEn7koNBQTQaqORIOZxXG",
+   "help": "https://advanslafayette-mfb.com/dormant-accounts/",
+   "category": "microfinance",
+   "id": "advans_2026",
+   "count": 6237
   }
  ],
- "built": "24 Dec 2026"
+ "built": "25 Dec 2026"
 }
